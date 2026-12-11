@@ -1,0 +1,27 @@
+export const BOOK_CATEGORIES = [
+  'Fiction',
+  'Literature & Classics',
+  'Science',
+  'Technology & Computing',
+  'History',
+  'Biography & Memoir',
+  'Philosophy',
+  'Psychology',
+  'Business & Economics',
+  'Self-Help & Habits',
+  'Mystery & Thriller',
+  'Fantasy & Sci-Fi',
+  'Romance',
+  'Poetry',
+  'Art & Architecture',
+  'Religion & Spirituality',
+  'Politics & Society',
+  'Travel & Culture',
+  'Health & Medicine',
+  'Cooking & Food',
+  'Kids',
+  'Comics & Graphic Novels',
+  'Others',
+] as const;
+
+export type BookCategory = (typeof BOOK_CATEGORIES)[number];

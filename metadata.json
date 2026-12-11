@@ -1,0 +1,6 @@
+{
+  "name": "BookNook",
+  "description": "A small online community library where readers add, discover, borrow, and return curated books.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
